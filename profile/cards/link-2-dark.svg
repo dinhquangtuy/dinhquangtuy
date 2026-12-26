@@ -6,11 +6,11 @@
 text{font-family:'JetBrains Mono',monospace;}
 .card-bg{fill:#140A0B;stroke:#2E1A1C;stroke-width:1;}
 
-    .lwrap{transform-box:fill-box;transform-origin:center;animation:link-pop 11s cubic-bezier(.22,.9,.35,1) infinite both;animation-delay:0.16s;}
+    .lwrap{animation:link-pop 11s ease-out infinite both;animation-delay:0.16s;}
     @keyframes link-pop{
-      0%{opacity:0;transform:scale(.86) translateY(6px);}
-      6%,82%{opacity:1;transform:scale(1) translateY(0);}
-      90%,100%{opacity:0;transform:scale(.88) translateY(4px);}
+      0%{opacity:0;transform:translateY(5px);}
+      6%,83%{opacity:1;transform:translateY(0);}
+      91%,100%{opacity:0;transform:translateY(3px);}
     }
   
 @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important;}.hold-vis{opacity:1 !important;transform:none !important;}.bg-noise{opacity:0.08 !important;}.sheen-bar{opacity:0 !important;}.git-branch{stroke-dashoffset:0 !important;}}

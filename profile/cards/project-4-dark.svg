@@ -6,25 +6,24 @@
 text{font-family:'JetBrains Mono',monospace;}
 .card-bg{fill:#140A0B;stroke:#2E1A1C;stroke-width:1;}
 
-    .pem{transform-box:fill-box;transform-origin:center;animation:p-pop 12.5s cubic-bezier(.22,.9,.35,1) infinite both;}
-    .pbody{animation:p-fade 12.5s ease-out infinite both;animation-delay:0.95s;}
-    .ptag{transform-box:fill-box;transform-origin:center;animation:p-pop 12.5s cubic-bezier(.22,.9,.35,1) infinite both;}
-    .pe0{animation-delay:0.75s;}
-    .pe1{animation-delay:0.83s;}
-    .pe2{animation-delay:0.91s;}
-    .pe3{animation-delay:0.99s;}
-    .pt0{animation-delay:1.20s;}
-    .pt1{animation-delay:1.33s;}
-    .pt2{animation-delay:1.46s;}
+    .pem,.ptag{animation:p-pop 12.5s ease-out infinite both;}
+    .pbody{animation:p-fade 12.5s ease-out infinite both;animation-delay:0.84s;}
+    .pe0{animation-delay:0.66s;}
+    .pe1{animation-delay:0.74s;}
+    .pe2{animation-delay:0.82s;}
+    .pe3{animation-delay:0.90s;}
+    .pt0{animation-delay:1.08s;}
+    .pt1{animation-delay:1.20s;}
+    .pt2{animation-delay:1.32s;}
     @keyframes p-pop{
-      0%{opacity:0;transform:scale(.3);}
-      5%,81%{opacity:1;transform:scale(1);}
-      89%,100%{opacity:0;transform:scale(.3);}
+      0%{opacity:0;}
+      5%,82%{opacity:1;}
+      90%,100%{opacity:0;}
     }
     @keyframes p-fade{
-      0%{opacity:0;transform:translateY(6px);}
-      6%,81%{opacity:1;transform:translateY(0);}
-      89%,100%{opacity:0;transform:translateY(4px);}
+      0%{opacity:0;transform:translateY(5px);}
+      6%,82%{opacity:1;transform:translateY(0);}
+      90%,100%{opacity:0;transform:translateY(3px);}
     }
   
 @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important;}.hold-vis{opacity:1 !important;transform:none !important;}.bg-noise{opacity:0.08 !important;}.sheen-bar{opacity:0 !important;}.git-branch{stroke-dashoffset:0 !important;}}
@@ -42,7 +41,6 @@ text{font-family:'JetBrains Mono',monospace;}
       <text x="36" y="96" font-size="14" font-weight="400" fill="#A98F8B">24/7 Vietnamese TTS &amp; YouTube Music Discord voice bot</text><text x="36" y="120" font-size="14" font-weight="400" fill="#A98F8B">optimized for Android Termux.</text>
     </g>
 
-    <!-- Bottom bar: language dot + tags -->
     <rect x="36" y="164" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
     <text x="56" y="174" font-size="13" font-weight="700" fill="#FBF3EC">Python</text>
     

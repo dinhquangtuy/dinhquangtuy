@@ -7,24 +7,23 @@ text{font-family:'JetBrains Mono',monospace;}
 .card-bg{fill:#FBF3EC;stroke:#EAD3CC;stroke-width:1;}
 
     .git-branch{stroke-dasharray:148;stroke-dashoffset:148;animation:branch-draw 11.5s ease-in-out infinite both;}
-    .commit-row{animation:row-in 11.5s cubic-bezier(.22,.9,.35,1) infinite both;}
-    .cr0{animation-delay:0.30s;}.cr1{animation-delay:0.72s;}.cr2{animation-delay:1.14s;}.cr3{animation-delay:1.56s;}
+    .commit-row{animation:row-in 11.5s ease-out infinite both;}
+    .cr0{animation-delay:0.30s;}.cr1{animation-delay:0.70s;}.cr2{animation-delay:1.10s;}.cr3{animation-delay:1.50s;}
     @keyframes branch-draw{
       0%,3%{stroke-dashoffset:148;}
-      22%,82%{stroke-dashoffset:0;}
+      21%,82%{stroke-dashoffset:0;}
       91%,100%{stroke-dashoffset:148;}
     }
     @keyframes row-in{
-      0%{opacity:0;transform:translateX(-10px);}
-      6%,78%{opacity:1;transform:translateX(0);}
-      86%,100%{opacity:0;transform:translateX(-6px);}
+      0%{opacity:0;transform:translateX(-8px);}
+      6%,80%{opacity:1;transform:translateX(0);}
+      88%,100%{opacity:0;transform:translateX(-4px);}
     }
   
 @media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important;}.hold-vis{opacity:1 !important;transform:none !important;}.bg-noise{opacity:0.08 !important;}.sheen-bar{opacity:0 !important;}.git-branch{stroke-dashoffset:0 !important;}}
 </style>
 <rect class="card-bg" x="0.5" y="0.5" width="1279" height="275" rx="16"/>
 
-    <!-- Header bar -->
     <rect x="36" y="28" width="10" height="10" rx="2.5" fill="#E1141A"/>
     <text x="56" y="37" font-size="13" font-weight="700" fill="#1E0B0C">ABOUT</text>
     <text x="120" y="37" font-size="13" font-weight="400" fill="#7A5E5A">$ git log --graph --oneline -n 4</text>
@@ -32,13 +31,12 @@ text{font-family:'JetBrains Mono',monospace;}
     <text x="1214" y="37" text-anchor="middle" font-size="11.5" font-weight="400" fill="#7A5E5A">main</text>
     <line x1="36" y1="56" x2="1244" y2="56" stroke="#EAD3CC" stroke-width="1"/>
 
-    <!-- Branch guide + animated line -->
     <line x1="52" y1="88" x2="52" y2="232" stroke="#F1E2DD" stroke-width="2.5" stroke-linecap="round"/>
     <line class="git-branch" x1="52" y1="88" x2="52" y2="232" stroke="#E1141A" stroke-width="2.5" stroke-linecap="round"/>
 
     
         <g class="commit-row hold-vis cr0">
-          <rect class="cnode" x="46" y="82" width="12" height="12" rx="3" fill="#9A0B10" stroke="#FBF3EC" stroke-width="2"/>
+          <rect x="46" y="82" width="12" height="12" rx="3" fill="#9A0B10" stroke="#FBF3EC" stroke-width="2"/>
           <text x="80" y="92" font-size="14" font-weight="700" fill="#E1141A">36d5586</text>
           <rect x="156" y="76" width="128" height="23" rx="5" fill="#F1E2DD" stroke="#E1141A" stroke-width="1"/>
            <text x="220" y="91.5" text-anchor="middle" font-size="11.5" font-weight="700" fill="#E1141A">(HEAD -&gt; main)</text>
@@ -47,7 +45,7 @@ text{font-family:'JetBrains Mono',monospace;}
         </g>
       
         <g class="commit-row hold-vis cr1">
-          <rect class="cnode" x="46" y="130" width="12" height="12" rx="3" fill="#E1141A" stroke="#FBF3EC" stroke-width="2"/>
+          <rect x="46" y="130" width="12" height="12" rx="3" fill="#E1141A" stroke="#FBF3EC" stroke-width="2"/>
           <text x="80" y="140" font-size="14" font-weight="700" fill="#E1141A">b18c58e</text>
           
           <text x="158" y="140" font-size="15" font-weight="400" fill="#1E0B0C">Deepening async Python, PostgreSQL &amp; Docker CI</text>
@@ -55,7 +53,7 @@ text{font-family:'JetBrains Mono',monospace;}
         </g>
       
         <g class="commit-row hold-vis cr2">
-          <rect class="cnode" x="46" y="178" width="12" height="12" rx="3" fill="#F08A80" stroke="#FBF3EC" stroke-width="2"/>
+          <rect x="46" y="178" width="12" height="12" rx="3" fill="#F08A80" stroke="#FBF3EC" stroke-width="2"/>
           <text x="80" y="188" font-size="14" font-weight="700" fill="#E1141A">a8dc5f4</text>
           
           <text x="158" y="188" font-size="15" font-weight="400" fill="#1E0B0C">Shipped FlowMeta Backend — async Graph API service</text>
@@ -63,7 +61,7 @@ text{font-family:'JetBrains Mono',monospace;}
         </g>
       
         <g class="commit-row hold-vis cr3">
-          <rect class="cnode" x="46" y="226" width="12" height="12" rx="3" fill="#F7C6BF" stroke="#FBF3EC" stroke-width="2"/>
+          <rect x="46" y="226" width="12" height="12" rx="3" fill="#F7C6BF" stroke="#FBF3EC" stroke-width="2"/>
           <text x="80" y="236" font-size="14" font-weight="700" fill="#E1141A">36ede0b</text>
           
           <text x="158" y="236" font-size="15" font-weight="400" fill="#1E0B0C">Started IT engineering at UTC Hanoi</text>

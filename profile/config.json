@@ -1,0 +1,123 @@
+{
+  "username": "dinhquangtuy",
+  "name": "QUANGTUY",
+  "role": "Backend Developer · Python, FastAPI & PostgreSQL",
+  "location": "Hanoi, Vietnam",
+  "avatar": "profile/avatar.jpg",
+  "avatarCrop": {
+    "top": 0,
+    "left": 0,
+    "width": 1,
+    "height": 1
+  },
+  "about": [
+    {
+      "message": "Building VisionPark AI — smart parking & LPR backend",
+      "date": "today"
+    },
+    {
+      "message": "Deepening async Python, PostgreSQL & Docker CI",
+      "date": "this week"
+    },
+    {
+      "message": "Shipped FlowMeta Backend — async Graph API service",
+      "date": "last month"
+    },
+    {
+      "message": "Started IT engineering at UTC Hanoi",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "SQLAlchemy", "icon": "sqlalchemy" },
+    { "name": "Pydantic", "icon": "pydantic" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "Alembic", "icon": "alembic" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Pytest", "icon": "pytest" },
+    { "name": "Ruff", "icon": "ruff" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GH Actions", "icon": "githubactions" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": ".NET", "icon": "dotnet" },
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "C++", "icon": "cplusplus" }
+  ],
+  "projects": [
+    {
+      "name": "VisionPark-AI",
+      "url": "https://github.com/vanbui-2705/VisionPark-AI",
+      "description": "Multi-building smart parking backend with LPR check-in, RBAC & automated fee calculation.",
+      "language": "Python",
+      "tags": ["FastAPI", "PostgreSQL", "Docker"]
+    },
+    {
+      "name": "flowmeta-backend",
+      "url": "https://github.com/dinhquangtuy/flowmeta-backend",
+      "description": "Layered FastAPI service for async Meta Graph API batch tasks with SSE log streaming.",
+      "language": "Python",
+      "tags": ["FastAPI", "SQLAlchemy", "Alembic"]
+    },
+    {
+      "name": "RentFlow_Management",
+      "url": "https://github.com/dinhquangtuy/RentFlow_Management",
+      "description": "Rental property management API with automated utility billing & VietQR webhooks.",
+      "language": "Python",
+      "tags": ["FastAPI", "SQLAlchemy", "VietQR"]
+    },
+    {
+      "name": "botdocvanban",
+      "url": "https://github.com/dinhquangtuy/botdocvanban",
+      "description": "24/7 Vietnamese TTS & YouTube Music Discord voice bot optimized for Android Termux.",
+      "language": "Python",
+      "tags": ["Discord", "TTS", "Termux"]
+    }
+  ],
+  "links": [
+    {
+      "label": "GitHub",
+      "handle": "@dinhquangtuy",
+      "url": "https://github.com/dinhquangtuy",
+      "icon": "github"
+    },
+    {
+      "label": "Repos",
+      "handle": "public code",
+      "url": "https://github.com/dinhquangtuy?tab=repositories",
+      "icon": "repos"
+    },
+    {
+      "label": "Activity",
+      "handle": "contributions",
+      "url": "https://github.com/dinhquangtuy?tab=overview",
+      "icon": "activity"
+    },
+    {
+      "label": "Email",
+      "handle": "dinhquangtuy.it",
+      "url": "mailto:dinhquangtuy.it@gmail.com",
+      "icon": "gmail"
+    }
+  ],
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "avatarShades": ["#F1E2DD", "#F7C6BF", "#F4A59B", "#F08A80", "#E64A47", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "avatarShades": ["#24100F", "#420E10", "#5A0D12", "#821016", "#B81319", "#E1141A", "#FF5A5E"]
+    }
+  }
+}

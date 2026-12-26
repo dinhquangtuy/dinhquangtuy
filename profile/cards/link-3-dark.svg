@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="305" height="88" viewBox="0 0 305 88" role="img" aria-label="Activity — contributions">
+<title>Activity — contributions</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,d09GMgABAAAAAASgABAAAAAACSwAAARHAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVF4AVBEICoYwhTALHgABNgIkAzgEIAWEPgcgDAcbdAfIngNu0zzipafrOFKhSG2S5MijxsfD83bVn/uqRvUWZDY70cIMFUrdG4E/loKIyL97+pOx2P8zZ/60BwQFwmCBjijFlCjF26bmJwHQ2AlHYEnh8+t/AHbY/V9WOHfgdLrVF34feJRx9B/9Y1HR+0AlHt9D7/uoKA4sCzBr0F32xOCz4BToA0iSpBDaZCFQGWMFstwX2YcBJbQEBkI3Emc57wTTqcMYYvtumAdDv0r6il5xgs1UYQDhgSUI7DylXRJCoUy7kXvaSDfSbgDrwPA4CIbAARJdGt4wdu1SAK+boFv8+/9bir8XcyYA8vCXH0jT0mdM0CuETglDcDEF50yh2EFw9CRTRfoL08zpUwgpBgAECqQo4x7pZSR2YRwEiDdBQrGzOsBP9FgM9NEpKU2QUcLqtsQEaSV1rRb3sJuuu1po4AjRUn/QD4wB+uAPYgmAEcAQAJJoSfESMgD3H95vrZobNDY3d3pqhLnQRGZWULVl2/OM+ofhm72g1ji8+SES9ebQjQao9VoIQkVoRKHzoHpMphi22EA4/LaRIxdV9E1Zbss2iKaqqL9vVZFWijfOFopXoLYbVSqZS/V63PCNt4aT30Hqr/Ycvm+GWRiG+UM3X6zcg19We2HewbtetcZQ3xtNpKgiR5ZVqZazI7w5pxuK4c0alRuvRv21fPMVtZfXdS3fCWAzUyX6895H4uLMDLobpPYyteSDgwNXY8NOUPjVxdR2K+5Fr6LtQdtFpvXmBHF16by4+4Bksp3j7KJFuM3m9JLoNdRLOW24XUhzdrVzcLD11dWXW8vGC7ti0+jStIjY8Hn3mNxxiy46f/XYcApPgLKDTOpNCeLi0u54Uk9SVHHi0pLuRAKx5SQI/OJiz+p0kJ7AfWlgpx2XZlfwkwgdOcpX43x6kUA9DjvuxROw1GHbKhgP0zFCpTA7RMKfzTV58+jGgC8U305ItpLBu3v3/J85zfhtmuD80zV59+jmcCCSOkxDcdVm2Evd2nr//Xvv/2z3s2WLXFd3KbqSzQaToBMo5rHacA9afpdpN0B5jb+zurbL5++ure4AZ5oetOvbPxw5BLADpNnFIDgmkHrKf+csOT7/t4Gi+Ak+ff+pm2D1T979+S97S5mOud+gXQLB1zWk3Qbc/+sNANFE+qXdQKdgDOpAJmpZs9YKPgnwvUA/9+n0tPY91yskZDcUouzCy/4kpDDGV1LSz9ukwnwXSaU58qQ2o0SI7WYRsAR9DNOWe4hcUn99VM88wBC2YtUw6oI6GFUlGUdySgqKOkJyOkgtjJK6tg2sOpbarpyCripGy6GclraSKcJjoOmb6enX63kxBC99RWs5hZCcp2cy+Z+YSmE1nNN6o+iual1v4dkXwFwBd7Zsa4FYWU5mrYXQdXsVsVraeGR7zupoaHPQ0iooGd/XlaaRwarRnlCv9r0+Oa6Gv1ZgAEL889H6yts=) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAP8ABAAAAAAB8gAAAOhAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGiIbHhxaBmA/U1RBVEwAZBEICoNUgnoLGAABNgIkAywEIAWERgcgDAcbPgbIPgxwQ4Yx8DYtZINJhAdu1LhRDB+bd9V25YyujvB+XVDRWhVZPUvdR0Du+BHBAklCoYiNYvssNP39Wnunng79h5qvnOiuY5rIYomh0cSSZpp4JUQyPPAcrt+YGFA05/NevAYFFG1OF3DY8w5PZNCdwAGtv7/5PrW8y7rA0gQCihMu3cPjqKjtY2Pg9X+ZP9/+B0iH3QDUmjyzEDS/PoH9j1M1zxLB9THguVCMQ2NhouGORS1ItxWs5L3S3rg1gNVStcIlwFqbUxxOB/HxBqMIg0d+eMIh+iICaQBAJElEwPZemTLqTZg2D7UI8F8AithnDOl4tMb27cAINJ0ztQr8EiS+YQu03rl2G2ogINFAko8z6u5EwUX2ChSwM5IAU2NvrcgJVAGGFNHKX2RKF+CdtMOhP3/hfgJpCHT/3oFlpF9QJUYkyUAeA3XsuHHTPgGbd6u3KRPJE3HEAlkAIGAARe0VgC0B+wYw4EAeRyBPZBYgSxYHqowiePFEs/+m97rI+TxOEjESWS5nAhAAFIAk2Au4AigCeQDAFm1yxBCPeKpCazMY08LKsNwv8POWhgV338L2XiKwzbc3hE6/75Rx9ydvLlp9A6fedMYarXuJQsF5pVsg/fxITjaoKPDBU1QesQqLr5zai+NwSbds/sLGvOJ90U1bz9xKTr3u0sLKa2zzeXTzuZJYPfYDKuit1DlTv9ph7HgLGYmGTX3FUzVnaoXJwyiLHd1iS4+3hLJydnKN3CSHD6UsSpc+PJ+2zbvaB8NenLDgGSxaOD1rm4kOl4pn5sOcl7vDwM9LvOoRz5saNf9zzTj5MB4ePNv2J0yTGdE00lfHcQdWFm2oPxVPCbWDu0rAyyDNQATifCr1zQNMA1aRWes5AtaR/75bWZk58KeWuZ/Al/fyIGz+tf1PdHDU/YY4AyD8wdCWCntL7W/NheAiRohYNCjbkIpEJHwYgM8CILhM7RElkS1xDARnyCicAl4FXCRlvpLJ8J6cAVcp0mYHxZSYJ8W1aJEJ0lRQnKQCyiSNj3MWeDAHJQgT0oyHCfAi1KAEkAY5ebl58Fo48WqwMF4hnHaUEEq6OZzcBAEY1gAKLI5XyyE9OtiuW7c9QFBDvqGj9JuiRql79a1xx/JaFNosdscC0qOLUZV5E5xNvPlXmoVF8XEi8JBRAp4HhcVBmmzC49E4JTp12siL5yHAZViLEpTp0Grmvolkjuj7H+QAKX0W+Df5DQAA) format('woff2');}
+text{font-family:'JetBrains Mono',monospace;}
+.card-bg{fill:#140A0B;stroke:#2E1A1C;stroke-width:1;}
+
+    .lwrap{transform-box:fill-box;transform-origin:center;animation:link-pop 11s cubic-bezier(.22,.9,.35,1) infinite both;animation-delay:0.32s;}
+    @keyframes link-pop{
+      0%{opacity:0;transform:scale(.86) translateY(6px);}
+      6%,82%{opacity:1;transform:scale(1) translateY(0);}
+      90%,100%{opacity:0;transform:scale(.88) translateY(4px);}
+    }
+  
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important;}.hold-vis{opacity:1 !important;transform:none !important;}.bg-noise{opacity:0.08 !important;}.sheen-bar{opacity:0 !important;}.git-branch{stroke-dashoffset:0 !important;}}
+</style>
+<rect class="card-bg" x="0.5" y="0.5" width="304" height="87" rx="16"/>
+
+    <g class="lwrap hold-vis">
+      <rect x="18" y="21" width="46" height="46" rx="10" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+      <g transform="translate(29.00,32.00) scale(1.0000)" fill="none" stroke="#FF5A5E" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" color="#FF5A5E"><rect x="3" y="3" width="4.5" height="4.5" rx="1"/><rect x="9.75" y="3" width="4.5" height="4.5" rx="1"/><rect x="16.5" y="3" width="4.5" height="4.5" rx="1"/><rect x="3" y="9.75" width="4.5" height="4.5" rx="1"/><rect x="9.75" y="9.75" width="4.5" height="4.5" rx="1"/><rect x="16.5" y="9.75" width="4.5" height="4.5" rx="1"/><rect x="3" y="16.5" width="4.5" height="4.5" rx="1"/><rect x="9.75" y="16.5" width="4.5" height="4.5" rx="1"/><rect x="16.5" y="16.5" width="4.5" height="4.5" rx="1"/></g>
+      <text x="78" y="42" font-size="15.5" font-weight="700" fill="#FBF3EC">Activity</text>
+      <text x="78" y="61" font-size="12" font-weight="400" fill="#A98F8B">contributions</text>
+      <g transform="translate(268,35)" fill="none" stroke="#A98F8B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M4 12 12 4"/><path d="M5 4h7v7"/>
+      </g>
+    </g>
+  
+</svg>

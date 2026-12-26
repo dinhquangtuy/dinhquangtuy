@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="214" viewBox="0 0 630 214" role="img" aria-label="flowmeta-backend — Layered FastAPI service for async Meta Graph API batch tasks with SSE log streaming.">
+<title>flowmeta-backend — Layered FastAPI service for async Meta Graph API batch tasks with SSE log streaming.</title>
+<style>
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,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) format('woff2');}
+text{font-family:'JetBrains Mono',monospace;}
+.card-bg{fill:#140A0B;stroke:#2E1A1C;stroke-width:1;}
+
+    .pem{transform-box:fill-box;transform-origin:center;animation:p-pop 12.5s cubic-bezier(.22,.9,.35,1) infinite both;}
+    .pbody{animation:p-fade 12.5s ease-out infinite both;animation-delay:0.45s;}
+    .ptag{transform-box:fill-box;transform-origin:center;animation:p-pop 12.5s cubic-bezier(.22,.9,.35,1) infinite both;}
+    .pe0{animation-delay:0.25s;}
+    .pe1{animation-delay:0.33s;}
+    .pe2{animation-delay:0.41s;}
+    .pe3{animation-delay:0.49s;}
+    .pt0{animation-delay:0.70s;}
+    .pt1{animation-delay:0.83s;}
+    .pt2{animation-delay:0.96s;}
+    @keyframes p-pop{
+      0%{opacity:0;transform:scale(.3);}
+      5%,81%{opacity:1;transform:scale(1);}
+      89%,100%{opacity:0;transform:scale(.3);}
+    }
+    @keyframes p-fade{
+      0%{opacity:0;transform:translateY(6px);}
+      6%,81%{opacity:1;transform:translateY(0);}
+      89%,100%{opacity:0;transform:translateY(4px);}
+    }
+  
+@media (prefers-reduced-motion:reduce){*{animation:none !important;transition:none !important;}.hold-vis{opacity:1 !important;transform:none !important;}.bg-noise{opacity:0.08 !important;}.sheen-bar{opacity:0 !important;}.git-branch{stroke-dashoffset:0 !important;}}
+</style>
+<rect class="card-bg" x="0.5" y="0.5" width="629" height="213" rx="16"/>
+
+    <rect class="pem hold-vis pe0" x="36" y="30" width="9" height="9" rx="2" fill="#FF5A5E"/><rect class="pem hold-vis pe1" x="48" y="30" width="9" height="9" rx="2" fill="#9A1218"/><rect class="pem hold-vis pe2" x="36" y="42" width="9" height="9" rx="2" fill="#E1141A"/><rect class="pem hold-vis pe3" x="48" y="42" width="9" height="9" rx="2" fill="#5A0D12"/>
+    <text x="72" y="47" font-size="18" font-weight="700" fill="#FBF3EC">flowmeta-backend</text>
+    <g transform="translate(576,32)" fill="none" stroke="#A98F8B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M5 13 13 5"/><path d="M6 5h7v7"/>
+    </g>
+    <line x1="36" y1="66" x2="594" y2="66" stroke="#2E1A1C" stroke-width="1"/>
+
+    <g class="pbody hold-vis">
+      <text x="36" y="96" font-size="14" font-weight="400" fill="#A98F8B">Layered FastAPI service for async Meta Graph API batch tasks</text><text x="36" y="120" font-size="14" font-weight="400" fill="#A98F8B">with SSE log streaming.</text>
+    </g>
+
+    <!-- Bottom bar: language dot + tags -->
+    <rect x="36" y="164" width="11" height="11" rx="2.5" fill="#FF5A5E"/>
+    <text x="56" y="174" font-size="13" font-weight="700" fill="#FBF3EC">Python</text>
+    
+      <g class="ptag hold-vis pt0">
+        <rect x="330" y="158" width="75" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="367.5" y="174" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">FastAPI</text>
+      </g>
+    
+      <g class="ptag hold-vis pt1">
+        <rect x="413" y="158" width="98" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="462" y="174" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">SQLAlchemy</text>
+      </g>
+    
+      <g class="ptag hold-vis pt2">
+        <rect x="519" y="158" width="75" height="24" rx="6" fill="#24100F" stroke="#2E1A1C" stroke-width="1"/>
+        <text x="556.5" y="174" text-anchor="middle" font-size="11.5" font-weight="400" fill="#A98F8B">Alembic</text>
+      </g>
+    
+  
+</svg>

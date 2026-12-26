@@ -37,8 +37,6 @@
     { "name": "SQLite", "icon": "sqlite" },
     { "name": "Alembic", "icon": "alembic" },
     { "name": "Docker", "icon": "docker" },
-    { "name": "Pytest", "icon": "pytest" },
-    { "name": "Ruff", "icon": "ruff" },
     { "name": "Git", "icon": "git" },
     { "name": "GH Actions", "icon": "githubactions" },
     { "name": "C#", "icon": "csharp" },
